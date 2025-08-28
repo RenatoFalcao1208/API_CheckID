@@ -28,9 +28,9 @@ let dados1 = JSON.parse(json1);
 
 //Criar variável para o link
 
-var link1 = `<a href="${dados1.link}">Visite o Perfil!</a>`;
-var link2 = `<a href="${dados1.link2}">Visite o Perfil!</a>`;
-var link3 = `<a href="${dados1.link3}">Visite o Perfil!</a>`;
+var link1 = `<a href="${dados1.link}">Visite a Pokedex!</a>`;
+var link2 = `<a href="${dados1.link2}">Visite a Pokedex!</a>`;
+var link3 = `<a href="${dados1.link3}">Visite a Pokedex!</a>`;
 
 //FRONT-END
 
@@ -74,3 +74,4 @@ function valor(){
 
 }
 console.log(dados1)
+
